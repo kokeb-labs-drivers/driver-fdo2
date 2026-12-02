@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp_timer.h
  * @brief Host stand-in for the microsecond clock: the module model's time.

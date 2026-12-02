@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: start-up waits for the power-up time and the replies, so a blocking call

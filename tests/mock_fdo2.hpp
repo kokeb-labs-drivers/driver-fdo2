@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file mock_fdo2.hpp
  * @brief An independent, byte-level, time-driven model of the FDO2 module and its UART, plus the

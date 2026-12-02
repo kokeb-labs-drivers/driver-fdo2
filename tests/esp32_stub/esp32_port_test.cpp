@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp32_port_test.cpp
  * @brief The ESP-IDF example port on the host, over stand-ins of the ESP-IDF headers: the default

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file config_invalid.cpp
  * @brief Must NOT compile: a `CheckedConfig` of an invalid `Config` is rejected at build time

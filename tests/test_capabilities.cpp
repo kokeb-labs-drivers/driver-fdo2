@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_capabilities.cpp
  * @brief Firmware gates (data sheets, revision tables) at every boundary.

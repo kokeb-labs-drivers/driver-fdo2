@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp_log.h
  * @brief Host stand-in for the ESP log: the messages are kept for the test.

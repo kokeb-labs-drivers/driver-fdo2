@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file read_returns_bool.cpp
  * @brief Must NOT compile: a Read hook that returns a bool cannot say how many bytes arrived, so

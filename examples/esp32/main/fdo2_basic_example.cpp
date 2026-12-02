@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file fdo2_basic_example.cpp
  * @brief Start the FDO2 from the menuconfig values and log the oxygen partial pressure and the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file main.cpp
  * @brief The FDO2 driver on your PC: start a simulated module, measure, meet each kind of

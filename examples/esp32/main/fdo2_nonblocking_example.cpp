@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file fdo2_nonblocking_example.cpp
  * @brief The same measurement without blocking: Start..() and Poll() from a task that does other

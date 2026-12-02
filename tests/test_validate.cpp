@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_validate.cpp
  * @brief Config validation: each bound at and one step beyond its limit.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file calibration.cpp
  * @brief The Calibration page's examples, compiled by the host build (never run).

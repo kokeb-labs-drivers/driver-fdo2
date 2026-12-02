@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-fdo2 authors
 # =============================================================================
 # Fuzz targets (docs/testing.md, "Fuzz tests")
 # =============================================================================

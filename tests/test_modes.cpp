@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_modes.cpp
  * @brief The CRC mode (A-8, A-9), the baud rate (A-10), the broadcast policies (A-13 to A-16) and

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file set_baud_wrong_type.cpp
  * @brief Must NOT compile: a SetBaudRate hook that returns void hides a failed rate change.

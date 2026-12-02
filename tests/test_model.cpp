@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_model.cpp
  * @brief Measurements through the model: values, units, the status policies, plausibility windows

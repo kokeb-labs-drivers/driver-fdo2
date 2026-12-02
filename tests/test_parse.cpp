@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_parse.cpp
  * @brief The strict reply grammar (data sheet 4.1, 4.3, 4.4) at its boundaries.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file port_without_read.cpp
  * @brief Must NOT compile: a port with no Read hook is not a UartPort.

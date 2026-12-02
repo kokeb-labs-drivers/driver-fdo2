@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_conversions.cpp
  * @brief Integer conversions: rounding, signs and the overflow edges.

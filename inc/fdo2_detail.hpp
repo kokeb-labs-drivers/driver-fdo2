@@ -11,6 +11,7 @@
 #ifndef FDO2_DETAIL_HPP
 #define FDO2_DETAIL_HPP
 
+#include <bit>
 #include <concepts>
 #include <cstdint>
 #include <limits>
@@ -19,10 +20,48 @@
 namespace fdo2::detail {
 
 /**
+ * @brief The bits of one byte-sized value as another, `std::bit_cast` where the standard library
+ * has it.
+ * @details GCC 10 and Clang 13, the declared compiler floor, have no `std::bit_cast`; there the two
+ * types are integers of one size and the conversion is the modular one of the language (the bits
+ * are the same in two's complement), so the result is still usable in a constant expression.
+ * @tparam To The result type.
+ * @tparam From The argument type, as large as `To`.
+ * @param from The value.
+ * @return The value of the same bits as `To`.
+ */
+template <typename To, typename From>
+[[nodiscard]] constexpr To BitCast(const From& from) noexcept {
+  static_assert(sizeof(To) == sizeof(From), "the two types are of one size");
+#if (defined(__clang__) && (__clang_major__ < 14)) ||                                              \
+    (defined(__GNUC__) && !defined(__clang__) && (__GNUC__ < 11))
+  static_assert(std::is_integral_v<To> && std::is_integral_v<From>,
+                "the fallback converts integers");
+  return static_cast<To>(from);
+#else
+  return std::bit_cast<To>(from);
+#endif
+}
+
+/**
  * @brief Reached only when a `_u8`, `_u16` or `_u32` literal does not fit its type: it is never
  * defined and not `constexpr`, so the constant evaluation fails and the build names it.
  */
+#if defined(__clang__) && (__clang_major__ < 14)
+// Clang 13, the declared compiler floor, does not evaluate a call of a consteval function that is
+// an argument in a template member, and then fails to link. On that compiler the literal operators
+// are constexpr: a value that does not fit is still a compile error wherever the literal is a
+// constant expression, and traps where it is not.
+inline void LiteralOutOfRange() noexcept {
+  __builtin_trap();
+}
+/// The keyword of the literal operators below: `constexpr` here.
+#define FDO2_LITERAL_EVAL constexpr
+#else
 void LiteralOutOfRange() noexcept;
+/// The keyword of the literal operators below: `consteval` here.
+#define FDO2_LITERAL_EVAL consteval
+#endif
 
 /**
  * @brief An integer constant of type `uint8_t`, for an argument whose parameter is `uint8_t`
@@ -30,7 +69,7 @@ void LiteralOutOfRange() noexcept;
  * @param v The literal's value.
  * @return `v` as `uint8_t`.
  */
-consteval std::uint8_t operator""_u8(unsigned long long v) noexcept {
+FDO2_LITERAL_EVAL std::uint8_t operator""_u8(unsigned long long v) noexcept {
   if (v > 0xFFULL) {
     LiteralOutOfRange();
   }
@@ -42,7 +81,7 @@ consteval std::uint8_t operator""_u8(unsigned long long v) noexcept {
  * @param v The literal's value.
  * @return `v` as `uint16_t`.
  */
-consteval std::uint16_t operator""_u16(unsigned long long v) noexcept {
+FDO2_LITERAL_EVAL std::uint16_t operator""_u16(unsigned long long v) noexcept {
   if (v > 0xFFFFULL) {
     LiteralOutOfRange();
   }
@@ -55,12 +94,13 @@ consteval std::uint16_t operator""_u16(unsigned long long v) noexcept {
  * @param v The literal's value.
  * @return `v` as `uint32_t`.
  */
-consteval std::uint32_t operator""_u32(unsigned long long v) noexcept {
+FDO2_LITERAL_EVAL std::uint32_t operator""_u32(unsigned long long v) noexcept {
   if (v > 0xFFFF'FFFFULL) {
     LiteralOutOfRange();
   }
   return static_cast<std::uint32_t>(v);
 }
+#undef FDO2_LITERAL_EVAL
 
 /**
  * @brief Matches a port hook against exactly one signature, `R(Args...) noexcept`, as a member

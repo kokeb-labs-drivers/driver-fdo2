@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file poll_with_elapsed_on_clock_port.cpp
  * @brief Must NOT compile: a port with a clock polls without an argument; passing the elapsed time

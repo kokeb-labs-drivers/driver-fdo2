@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp32_host_hooks.hpp
  * @brief What the host stand-ins of the ESP-IDF headers share: the module model they talk to and

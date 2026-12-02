@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp_rom_sys.h
  * @brief Host stand-in for the ROM busy-wait.

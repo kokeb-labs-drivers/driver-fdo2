@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file poll_without_elapsed_on_noclock_port.cpp
  * @brief Must NOT compile: a port without a clock must pass the elapsed time to Poll().
