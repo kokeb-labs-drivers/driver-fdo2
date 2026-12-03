@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-fdo2 authors
+
 """One command and its reply, with the time each part may take.
 
 Reads: A transaction is five steps, left to right. The driver drops what is in the receive buffer, writes the command

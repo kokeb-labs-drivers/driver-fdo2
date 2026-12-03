@@ -14,20 +14,21 @@ are the datasheet's own (the printed page numbers).
   (2025-06). Get it from the [vendor page](https://www.pyroscience.com/en/downloads/legacy) or as a
   [PDF](https://www.pyroscience.com/en/downloads/legacy?file=files/website_data/Downloads/Manuals/Meters/Datasheet_FDO2.pdf&cid=24471).
   SHA-256 of the file used: `83d026721d08e07e4e82ec268072354f81d07eb92a7fea321f54195e4df6aea5`.
-- **Product change notification: Low-pass filter and noise erratum**, PyroScience PCN-FDO2-G2-001, revision n/a
+- **Product change notification: Low-pass filter and noise erratum**, PyroScience PCN-FDO2-G2-001, revision none printed
   (2026-03). Get it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
   [PDF](https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Product%20Change%20Notifications/PCN-FDO2-G2-001.pdf&cid=25762).
   SHA-256 of the file used: `db87761e164dda4256430adec6ade7c5cfd23bf89ea9c28e0f813fc35391adc5`.
-- **Product change notification: FDO2 replaced by FDO2-G2**, PyroScience PCN-FDO2-002, revision n/a (2025-05). Get it
-  from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
+- **Product change notification: FDO2 replaced by FDO2-G2**, PyroScience PCN-FDO2-002, revision none printed (2025-05).
+  Get it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
   [PDF](https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Product%20Change%20Notifications/PCN-FDO2-002.pdf&cid=24463).
   SHA-256 of the file used: `c6876c8de992aed439297fefee86ca7d395e3624100ea4bbe6ec0c981af7703f`.
-- **Quick start guide: Quick Start FDO2-G2 evaluation kit**, PyroScience Quick_Start_FDO2-G2, revision v1.00 (n/a). Get
-  it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
+- **Quick start guide: Quick Start FDO2-G2 evaluation kit**, PyroScience Quick_Start_FDO2-G2, revision v1.00 (none
+  printed). Get it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
   [PDF](https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Manuals/Meters/Quick_Start_FDO2-G2.pdf&cid=24459).
   SHA-256 of the file used: `583d8a7f22a27162533ca44b505a75965d9b1a48fb40e9b39d89fb8f1a67d7a4`.
-- **Datasheet: FDO2-FTC flow-through cell data sheet (accessory)**, PyroScience Data Sheet_FDO2_FTC, revision n/a (n/a).
-  Get it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as a
+- **Datasheet: FDO2-FTC flow-through cell data sheet (accessory)**, PyroScience Data Sheet_FDO2_FTC, revision none
+  printed (none printed). Get it from the [vendor page](https://www.pyroscience.com/en/products/all-meters/fdo2-g2) or as
+  a
   [PDF](https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Manuals/Meters/Data%20Sheet_FDO2_FTC.PDF&cid=24458).
   SHA-256 of the file used: `037fea1a8b94016ed95d5be46f2d1ace827d10bb19da605d508df97b6d9f8cd9`.
 - **Datasheet: FDO2-EXT Modbus and analog extension module data sheet**, PyroScience Datasheet_FDO2-EXT, revision v5

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file FreeRTOS.h
  * @brief Host stand-in for the FreeRTOS tick type: a 100 Hz tick, as the ESP-IDF default.

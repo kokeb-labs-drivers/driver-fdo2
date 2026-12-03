@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_encode.cpp
  * @brief Command encoders: exact bytes, argument ranges and the longest command.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file fuzz_fdo2_parse.cpp
  * @brief Fuzzes the reply parser and the line assembler with arbitrary bytes.

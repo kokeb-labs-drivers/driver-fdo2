@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_calibration.cpp
  * @brief Two-point calibration (data sheet 4.3, #CALO / #CAHI): steady-state guard, rejected

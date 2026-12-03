@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file uart.h
  * @brief Host stand-in for the ESP-IDF UART driver: the line is the module model.

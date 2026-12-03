@@ -123,8 +123,8 @@ template <typename T>
 constexpr uint16_t Crc16Modbus(std::span<const T> data) noexcept {
   uint32_t crc = 0xFFFFU;
   for (const T item : data) {
-    crc ^=
-        static_cast<uint32_t>(std::bit_cast<uint8_t>(item)); // the byte, not the character's value
+    crc ^= static_cast<uint32_t>(
+        detail::BitCast<uint8_t>(item)); // the byte, not the character's value
     for (uint32_t bit = 0U; bit < 8U; ++bit) {
       const bool lsb = (crc & 1U) != 0U;
       crc >>= 1U;
@@ -383,7 +383,7 @@ public:
       discarding_ = true;
       return PushResult::Bad;
     }
-    buf_[len_] = std::bit_cast<char>(byte);
+    buf_[len_] = detail::BitCast<char>(byte);
     ++len_;
     return PushResult::Pending;
   }

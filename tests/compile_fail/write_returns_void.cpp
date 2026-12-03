@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file write_returns_void.cpp
  * @brief Must NOT compile: a Write hook that returns nothing hides a failed transmit, so the

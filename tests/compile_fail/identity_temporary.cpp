@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file identity_temporary.cpp
  * @brief Must NOT compile: `GetIdentity()` of a temporary driver would dangle, so the rvalue

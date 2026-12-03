@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file fuzz_fdo2.cpp
  * @brief Fuzzes the driver: random configuration, random call sequences over the model with random

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_safety.cpp
  * @brief The safety contracts: start-up never ends in `Idle` without its identity check (B1), no

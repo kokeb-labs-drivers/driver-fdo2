@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file settings.cpp
  * @brief The Settings page's examples (CRC, baud rate, broadcast, user memory), compiled by the

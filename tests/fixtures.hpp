@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file fixtures.hpp
  * @brief Shared helpers of the host tests: a driver over the model, parsing and feeding helpers.

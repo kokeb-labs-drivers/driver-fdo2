@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file esp_err.h
  * @brief Host stand-in for the ESP-IDF error type, so that the example port compiles on the host.

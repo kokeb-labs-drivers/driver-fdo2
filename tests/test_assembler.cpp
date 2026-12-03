@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file test_assembler.cpp
  * @brief The line assembler: framing, resynchronisation and the 800-character boundary.

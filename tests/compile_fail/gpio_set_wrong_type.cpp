@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-fdo2 authors
 /**
  * @file gpio_set_wrong_type.cpp
  * @brief Must NOT compile: a GpioSet hook that returns nothing hides a failed pin write.
