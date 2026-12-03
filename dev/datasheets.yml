@@ -41,7 +41,7 @@ documents:
     title: "Low-pass filter and noise erratum"
     kind: Product change notification
     number: "PCN-FDO2-G2-001"
-    revision: "n/a"
+    revision: "none printed"
     date: "2026-03"
     url: https://www.pyroscience.com/en/products/all-meters/fdo2-g2
     pdf: "https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Product\
@@ -54,7 +54,7 @@ documents:
     title: "FDO2 replaced by FDO2-G2"
     kind: Product change notification
     number: "PCN-FDO2-002"
-    revision: "n/a"
+    revision: "none printed"
     date: "2025-05"
     url: https://www.pyroscience.com/en/products/all-meters/fdo2-g2
     pdf: "https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Product\
@@ -68,7 +68,7 @@ documents:
     kind: Quick start guide
     number: "Quick_Start_FDO2-G2"
     revision: "v1.00"
-    date: "n/a"
+    date: "none printed"
     url: https://www.pyroscience.com/en/products/all-meters/fdo2-g2
     pdf: "https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Manuals\
       /Meters/Quick_Start_FDO2-G2.pdf&cid=24459"
@@ -80,8 +80,8 @@ documents:
     title: "FDO2-FTC flow-through cell data sheet (accessory)"
     kind: Datasheet
     number: "Data Sheet_FDO2_FTC"
-    revision: "n/a"
-    date: "n/a"
+    revision: "none printed"
+    date: "none printed"
     url: https://www.pyroscience.com/en/products/all-meters/fdo2-g2
     pdf: "https://www.pyroscience.com/en/products/all-meters/fdo2-g2?file=files/website_data/Downloads/Manuals\
       /Meters/Data%20Sheet_FDO2_FTC.PDF&cid=24458"
