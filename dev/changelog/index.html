@@ -1088,6 +1088,8 @@ affected API.</p>
 </ul>
 <h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
 <ul>
+<li><strong>plan-driver skill: the driver stands on its own.</strong> The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.</li>
 <li><code>CalibrateHigh()</code> accepts 10 to 2000 hPa.</li>
 <li><code>Deinitialize()</code> returns <code>Busy</code> while a flash write is pending; <code>PowerCycle()</code> waits for it; an aborted or failed
   <code>EnsureInitialized()</code> leaves the driver uninitialised so the next call identifies the module again.</li>
