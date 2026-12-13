@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-fdo2 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """One command and its reply, with the time each part may take.
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated fdo2_version.h, so they cannot drift from

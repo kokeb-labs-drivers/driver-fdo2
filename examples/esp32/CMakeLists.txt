@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-fdo2 authors
+# Copyright (c) 2026 Kokeb Labs
 # =============================================================================
 # FDO2 driver: ESP-IDF examples (ESP32-C6)
 # =============================================================================

@@ -2,7 +2,7 @@
  * @file fdo2_types.hpp
  * @brief Public types of the FDO2 driver: errors, `Result<T>`, the status word, measurements,
  * configuration, firmware capabilities and the pure conversions.
- * @copyright Copyright (c) 2026 The driver-fdo2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data and `constexpr` functions with no platform dependency, so

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_fdo2_port.hpp
  * @brief The host port: the driver's UART hooks over a simulated FDO2, so the example runs on any

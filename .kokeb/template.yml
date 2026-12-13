@@ -12,7 +12,7 @@ description: "C++20 driver for the PyroScience FDO2-G2 and FDO2 optical oxygen s
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-fdo2"
-author: "The driver-fdo2 authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://www.pyroscience.com/en/products/all-meters/fdo2-g2"
 platforms: [host, esp32]

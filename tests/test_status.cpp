@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_status.cpp
  * @brief The status word (data sheet 4.3): bits, classes and the two policies' boundaries.

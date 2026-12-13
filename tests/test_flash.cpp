@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_flash.cpp
  * @brief Flash-writing commands (data sheet 4.3, WARNING): consent, budget, counting at send time,

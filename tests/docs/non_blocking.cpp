@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file non_blocking.cpp
  * @brief The non-blocking page's examples (a super-loop and a port without a clock), compiled by
