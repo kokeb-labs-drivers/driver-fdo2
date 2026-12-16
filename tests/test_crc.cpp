@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_crc.cpp
  * @brief CRC-16/MODBUS (data sheet 4.2): the check value, the worked examples, equality with the

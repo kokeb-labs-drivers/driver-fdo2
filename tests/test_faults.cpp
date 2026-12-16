@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_faults.cpp
  * @brief Every way a reply can be bad (hardware lessons: validity, resynchronisation, retries):

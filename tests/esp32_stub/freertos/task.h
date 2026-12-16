@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-fdo2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file task.h
  * @brief Host stand-in for `vTaskDelay()`: the test's module clock moves.

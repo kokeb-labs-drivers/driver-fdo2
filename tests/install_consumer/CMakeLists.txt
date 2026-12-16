@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-fdo2 authors
+# Copyright (c) 2026 Kokeb Labs
 # A project outside the source tree that uses only the installed package:
 # find_package(fdo2) and fdo2::fdo2. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

@@ -2,7 +2,7 @@
  * @file esp32_fdo2_port.hpp
  * @brief ESP-IDF port for the FDO2 driver: the UART driver for the line, esp_timer for the clock,
  * esp_rom for delays, an optional GPIO for the supply switch and ESP_LOG for the log hook.
- * @copyright Copyright (c) 2026 The driver-fdo2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Start from this file for any ESP-IDF target. The pins are in Esp32Fdo2Pins; the defaults match
  * the wiring table in examples/esp32/README.md.

@@ -2,7 +2,7 @@
  * @file fdo2_protocol.hpp
  * @brief The FDO2 line protocol as pure functions: CRC-16, command encoders, the line assembler
  * and the strict reply parser. No port, no state outside the objects, no allocation.
- * @copyright Copyright (c) 2026 The driver-fdo2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Datasheet section 4 (G2 data sheet, printed pages 10 to 17). A command is `#HEAD`, values

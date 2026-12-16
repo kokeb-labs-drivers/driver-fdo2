@@ -1,7 +1,7 @@
 /**
  * @file fdo2.ipp
  * @brief FDO2 driver implementation, included by `fdo2.hpp`.
- * @copyright Copyright (c) 2026 The driver-fdo2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section numbers refer to the FDO2-G2 data sheet (printed pages equal PDF pages).
  */

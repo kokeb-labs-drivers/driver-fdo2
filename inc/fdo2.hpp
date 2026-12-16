@@ -1,7 +1,7 @@
 /**
  * @file fdo2.hpp
  * @brief FDO2 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-fdo2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `fdo2::FDO2<Port>` drives one PyroScience FDO2-G2 or FDO2 optical oxygen module through a

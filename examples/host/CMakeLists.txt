@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-fdo2 authors
+# Copyright (c) 2026 Kokeb Labs
 # =============================================================================
 # FDO2 driver: host example (any PC, no hardware)
 # =============================================================================
