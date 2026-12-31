@@ -22,7 +22,7 @@
         
       
       
-      <link rel="icon" href="../assets/kokeb/favicon.svg">
+      <link rel="icon" href="../assets/kokeb/favicon-2.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
@@ -77,13 +77,14 @@
 
     
   <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
+  <link rel="stylesheet" href="../assets/kokeb/brand-2.css">
 
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts.css">
-  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts.css"></noscript>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
+  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
@@ -95,8 +96,7 @@
   
   
   
-  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1b2140" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kokeb Labs">
   <meta property="og:title" content="Non-blocking use - FDO2 Driver">
@@ -153,9 +153,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="FDO2 Driver" class="md-header__button md-logo" aria-label="FDO2 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -383,9 +381,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="FDO2 Driver" class="md-nav__button md-logo" aria-label="FDO2 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     FDO2 Driver
@@ -1154,7 +1150,7 @@ returns <code>Ok(false)</code> while the operation is pending, <code>Ok(true)</c
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Each box is a State of fdo2::FDO2, read from the enumeration in inc/fdo2_types.hpp; each arrow is a call or an event that moves it. Start-up goes through PoweringUp to Idle. An operation (Start* or a blocking call) puts the driver in Waiting; a good reply returns it to Idle. A timeout, a CRC error or a refused line sends it through Draining, where input is discarded until the line is quiet, so a late reply is never read as the next answer. A flash-writing command or a baud change that ended without a confirmed echo leaves StateUnknown, which only Resync() or a power cycle ends. While the module streams, Idle is reported as Streaming. The transitions are fixed in this figure and checked against the names used in src/fdo2.ipp.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/17db3416a4026ca6b0d275cf27a238e9be575425/inc/fdo2_types.hpp"><code>inc/fdo2_types.hpp</code></a> <code>State</code>; <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/17db3416a4026ca6b0d275cf27a238e9be575425/src/fdo2.ipp"><code>src/fdo2.ipp</code></a> <code>State transitions</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/17db3416a4026ca6b0d275cf27a238e9be575425/docs/diagrams/figures/state-machine.py"><code>docs/diagrams/figures/state-machine.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/0a11d9d5ce5e70812bbae573502368f7598c844c/inc/fdo2_types.hpp"><code>inc/fdo2_types.hpp</code></a> <code>State</code>; <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/0a11d9d5ce5e70812bbae573502368f7598c844c/src/fdo2.ipp"><code>src/fdo2.ipp</code></a> <code>State transitions</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/0a11d9d5ce5e70812bbae573502368f7598c844c/docs/diagrams/figures/state-machine.py"><code>docs/diagrams/figures/state-machine.py</code></a>.</p>
 </details>
 <table>
 <thead>
@@ -1206,7 +1202,7 @@ that does not poll stays <code>Busy</code>; <code>FlashWritePending()</code> sho
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>A transaction is five steps, left to right. The driver drops what is in the receive buffer, writes the command and its carriage return, then waits for the module: the module echoes the command, with its values, and ends the reply with one carriage return. The wait is the characters' airtime at the current baud rate, plus the module's processing allowance for the command (command_ms, measurement_ms, calibration_ms, flash_ms or logo_ms of the Config), plus margin_ms. The numbers shown are the Config defaults, read from inc/fdo2_types.hpp. A reply that does not end in time is a Timeout: the driver drains the line, and sends an idempotent read again when retries allow.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/17db3416a4026ca6b0d275cf27a238e9be575425/inc/fdo2_types.hpp"><code>inc/fdo2_types.hpp</code></a> <code>Config</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/17db3416a4026ca6b0d275cf27a238e9be575425/docs/diagrams/figures/transaction-timing.py"><code>docs/diagrams/figures/transaction-timing.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/0a11d9d5ce5e70812bbae573502368f7598c844c/inc/fdo2_types.hpp"><code>inc/fdo2_types.hpp</code></a> <code>Config</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-fdo2/blob/0a11d9d5ce5e70812bbae573502368f7598c844c/docs/diagrams/figures/transaction-timing.py"><code>docs/diagrams/figures/transaction-timing.py</code></a>.</p>
 </details>
 <p>The deadline of a request is the allowance for its command (<code>measurement_ms</code>, <code>calibration_ms</code>, <code>flash_ms</code>, ...)
 plus the time the line needs for the bytes plus <code>Config::margin_ms</code>.</p>
@@ -1363,6 +1359,11 @@ plus the time the line needs for the bytes plus <code>Config::margin_ms</code>.<
         }
         return (text ? text + ": table" : "Table") + ", scrolls sideways";
       }
+      function more(w) {
+        var rest = w.scrollWidth - w.clientWidth, left = Math.abs(w.scrollLeft);
+        w.classList.toggle("kb-more-left", rest > 1 && left > 1);
+        w.classList.toggle("kb-more-right", rest > 1 && left < rest - 1);
+      }
       function scrollable() {
         var wraps = document.querySelectorAll(".md-typeset__scrollwrap");
         for (var i = 0; i < wraps.length; i++) {
@@ -1376,6 +1377,7 @@ plus the time the line needs for the bytes plus <code>Config::margin_ms</code>.<
             w.removeAttribute("role");
             w.removeAttribute("aria-label");
           }
+          more(w);
         }
       }
       var timer = 0;
@@ -1383,6 +1385,10 @@ plus the time the line needs for the bytes plus <code>Config::margin_ms</code>.<
       scrollable();
       window.addEventListener("resize", later);
       window.addEventListener("load", later);
+      document.addEventListener("scroll", function (e) {
+        var w = e.target;
+        if (w.classList && w.classList.contains("md-typeset__scrollwrap")) { more(w); }
+      }, {capture: true, passive: true});
       if (window.MutationObserver) {
         new MutationObserver(later).observe(document.body, {childList: true, subtree: true});
       }
