@@ -37,11 +37,14 @@ namespace detail {
 // Optional hooks: a `Declares*` concept only tests the name, the `Has*` concept the exact
 // signature, `noexcept` and the result type; the driver rejects a hook that is declared but does
 // not match (KB-CPP20-007).
+// The address finds a hook with any parameters; the call finds an overloaded one, whose address
+// alone is ambiguous.
 
 /// The port declares something called `GpioSet` (used to reject a misdeclared hook).
 template <typename Port>
-concept DeclaresGpioSet =
-    requires(Port& port) { port.GpioSet(CtrlPin::Power, GpioSignal::ACTIVE); };
+concept DeclaresGpioSet = requires { &Port::GpioSet; } || requires(Port& port) {
+  port.GpioSet(CtrlPin::Power, GpioSignal::ACTIVE);
+};
 
 /// The port drives control pins: `bool GpioSet(CtrlPin, GpioSignal) noexcept`.
 template <typename Port>
@@ -50,7 +53,8 @@ concept HasGpioSet =
 
 /// The port declares something called `DelayUs`.
 template <typename Port>
-concept DeclaresDelayUs = requires(Port& port) { port.DelayUs(1_u32); };
+concept DeclaresDelayUs =
+    requires { &Port::DelayUs; } || requires(Port& port) { port.DelayUs(1_u32); };
 
 /// The port waits: `void DelayUs(uint32_t us) noexcept`. A narrower parameter would truncate long
 /// waits.
@@ -59,7 +63,7 @@ concept HasDelayUs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&
 
 /// The port declares something called `NowUs`.
 template <typename Port>
-concept DeclaresNowUs = requires(Port& port) { port.NowUs(); };
+concept DeclaresNowUs = requires { &Port::NowUs; } || requires(Port& port) { port.NowUs(); };
 
 /// The port has a clock: `uint32_t NowUs() noexcept`.
 template <typename Port>
@@ -67,7 +71,8 @@ concept HasNowUs = requires { ExactHook<Port, uint32_t() noexcept>::Take(&Port::
 
 /// The port declares something called `SetBaudRate`.
 template <typename Port>
-concept DeclaresSetBaudRate = requires(Port& port) { port.SetBaudRate(1_u32); };
+concept DeclaresSetBaudRate =
+    requires { &Port::SetBaudRate; } || requires(Port& port) { port.SetBaudRate(1_u32); };
 
 /// The port reconfigures its UART: `bool SetBaudRate(uint32_t baud) noexcept`.
 template <typename Port>
@@ -76,7 +81,8 @@ concept HasSetBaudRate =
 
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
