@@ -30,6 +30,7 @@ ctest --test-dir build --output-on-failure
 | [`tests/esp32_stub/`](../tests/esp32_stub/esp32_port_test.cpp) | The ESP32 example port compiled on the host against stubs of the ESP-IDF headers (`fdo2_esp32_port_test`): the default power pin -1 is a valid no-op, `DelayUs` yields |
 | [`tests/test_model.cpp`](../tests/test_model.cpp) | The model against the driver's constants |
 | [`tests/test_version.cpp`](../tests/test_version.cpp), [`test_kconfig.cpp`](../tests/test_kconfig.cpp) | Version getters, `KconfigDefaults()` |
+| [`tests/test_documented.cpp`](../tests/test_documented.cpp) | Documented figures and limits: defaults, range ends and refusals |
 | [`tests/compile_fail/`](../tests/compile_fail/not_a_port.cpp) | Code that must not compile, each for its `EXPECT:` diagnostic: a port without a required hook, a hook with a narrowed parameter or without `noexcept`, a `Poll()` of the wrong form, an invalid `CheckedConfig` |
 | [`tests/docs/`](../tests/docs/my_port.hpp) | Every code block on this site, compiled against the driver |
 | [`examples/host/`](../examples/host/README.md) | The host example, built and run; its output is compared with `expected_output.txt` |
