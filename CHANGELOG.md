@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `GpioSet()`, `NowUs()`, `SetBaudRate()` or `Log()` hook with the wrong parameters is a compile error. It was
+  taken for a missing hook and never called. A port with such a member under a hook's name must correct its
+  signature or rename it.
+
 ### Added
 
 - First version: a C++20 driver for the PyroScience FDO2-G2 and the legacy FDO2 optical oxygen modules on UART.
