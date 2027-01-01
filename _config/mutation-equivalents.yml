@@ -1,0 +1,108 @@
+---
+# Mutants that cannot change what the unit tests observe, each with its reason (ci-tools ru-mutation,
+# `equivalents_file`). An id that no longer matches a mutant fails the run: remove it with the code.
+equivalent:
+  - id: m-6865de04dd0b
+    reason: "fdo2.hpp:45 lcr-or: Second or first alternative of a port-detection concept; every port the unit tests can build declares the member, so no test observes the difference."
+  - id: m-c0c44603a748
+    reason: "fdo2.hpp:57 lcr-or: Second or first alternative of a port-detection concept; every port the unit tests can build declares the member, so no test observes the difference."
+  - id: m-09e82cf3f472
+    reason: "fdo2.hpp:66 lcr-or: Second or first alternative of a port-detection concept; every port the unit tests can build declares the member, so no test observes the difference."
+  - id: m-462b292c5e56
+    reason: "fdo2.hpp:75 lcr-or: Second or first alternative of a port-detection concept; every port the unit tests can build declares the member, so no test observes the difference."
+  - id: m-330fb71271b2
+    reason: "fdo2.hpp:85 lcr-or: Second or first alternative of a port-detection concept; every port the unit tests can build declares the member, so no test observes the difference."
+  - id: m-959e1cfd2443
+    reason: "fdo2.hpp:695 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-9ce2f13d2fdc
+    reason: "fdo2.hpp:696 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-ee6b6168aa5b
+    reason: "fdo2.hpp:698 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-2e7e32cab4ec
+    reason: "fdo2.hpp:699 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-f9586266f12a
+    reason: "fdo2.hpp:701 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-a1fa949b0931
+    reason: "fdo2.hpp:702 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-d5331549706f
+    reason: "fdo2.hpp:703 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-96a6f74ecad2
+    reason: "fdo2.hpp:704 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-b0f162245361
+    reason: "fdo2.hpp:705 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-7d2398dd12e2
+    reason: "fdo2.hpp:706 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-e3b193dbe4d8
+    reason: "fdo2.hpp:707 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-a1906757b7e2
+    reason: "fdo2.hpp:708 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-83369e466243
+    reason: "fdo2.hpp:716 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-aa486c43edce
+    reason: "fdo2.hpp:721 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-3398e09a8625
+    reason: "fdo2.hpp:723 const: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-d15cd08e6594
+    reason: "fdo2.hpp:724 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-fb0cc0f49a37
+    reason: "fdo2.hpp:725 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-1c2dc837853f
+    reason: "fdo2.hpp:726 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-69eb9027d391
+    reason: "fdo2.hpp:727 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-39a2192ac603
+    reason: "fdo2.hpp:728 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-433e69392cdb
+    reason: "fdo2.hpp:730 bool-false: Member initialiser: assigned by BeginInitialize()/resetSession() or before its first use, and every getter is gated on the state."
+  - id: m-8455b5bfb636
+    reason: "fdo2_detail.hpp:38 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-5c300fb2f216
+    reason: "fdo2_detail.hpp:73 ror-gt: Saturation: at the limit both comparisons return the same value."
+  - id: m-4fdbb4982265
+    reason: "fdo2_detail.hpp:85 ror-gt: Saturation: at the limit both comparisons return the same value."
+  - id: m-02c93c535653
+    reason: "fdo2_detail.hpp:98 ror-gt: Saturation: at the limit both comparisons return the same value."
+  - id: m-efaec886049d
+    reason: "fdo2_detail.hpp:119 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-1268eb490922
+    reason: "fdo2_detail.hpp:177 ror-gt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-676faf4318c4
+    reason: "fdo2_detail.hpp:177 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-8244019a03a1
+    reason: "fdo2_detail.hpp:177 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-84dc376e0155
+    reason: "fdo2_detail.hpp:177 ror-lt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-314536792931
+    reason: "fdo2_types.hpp:506 ror-gt: Saturation: at the limit both comparisons return the same value."
+  - id: m-2e39c2b3f624
+    reason: "fdo2_types.hpp:657 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-265d83458b28
+    reason: "fdo2_types.hpp:658 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-872e1d30654b
+    reason: "fdo2_types.hpp:716 ror-ge: At num = 0 both branches return 0."
+  - id: m-10729d12ac2b
+    reason: "fdo2_uart_interface.hpp:125 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-65b0411a8070
+    reason: "fdo2.ipp:177 ror-ge: At dt_us equal to the remaining time both branches give 0."
+  - id: m-a41e6f1db513
+    reason: "fdo2.ipp:188 ror-gt: At ms equal to the cap both branches give the same value."
+  - id: m-568d9e0cffd8
+    reason: "fdo2.ipp:332 const: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-9d0d1ea13055
+    reason: "fdo2.ipp:332 aor-add: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-53f624a244e8
+    reason: "fdo2.ipp:333 ror-lt: One more spare round of a safety cap: the loop ends on its time condition first."
+  - id: m-3849a0117caf
+    reason: "fdo2.ipp:1705 const: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-7d8e856512f0
+    reason: "fdo2.ipp:1706 ror-lt: One more spare round of a safety cap: the loop ends on its time condition first."
+  - id: m-250f510aeeed
+    reason: "fdo2.ipp:1714 aor-add: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-f8dd7751d59e
+    reason: "fdo2.ipp:1714 const: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-16049bcd90e3
+    reason: "fdo2.ipp:1715 ror-lt: One more spare round of a safety cap: the loop ends on its time condition first."
+  - id: m-129da33d1c6c
+    reason: "fdo2.ipp:1891 const: Spare rounds of a safety cap: the loop ends on its time condition first."
+  - id: m-f0bfa99c92df
+    reason: "fdo2.ipp:1892 ror-lt: One more spare round of a safety cap: the loop ends on its time condition first."

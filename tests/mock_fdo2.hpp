@@ -23,6 +23,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <deque>
+#include <ranges>
 #include <string>
 #include <vector>
 
@@ -258,6 +259,13 @@ public:
   void Elapse(uint64_t us) {
     now_us += us;
     delay_total_us += us;
+  }
+
+  /// Put bytes in front of the host, readable now (a line the module did not send in answer).
+  void Inject(const std::string& bytes) {
+    for (const char c : std::views::reverse(bytes)) {
+      tx_.push_front(TxByte{now_us, static_cast<uint8_t>(c), false});
+    }
   }
 
   /// Drop every byte already received by the host.
